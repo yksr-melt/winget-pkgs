@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+PackageIdentifier: Yukishiro.Meltype
+PackageVersion: 2.0.0
+InstallerType: exe
+Scope: user
+InstallModes:
+  - interactive
+  - silent
+  - silentWithProgress
+InstallerSwitches:
+  Silent: /VERYSILENT /MERGETASKS="!meltypeime"
+  SilentWithProgress: /SILENT /MERGETASKS="!meltypeime"
+  Log: /LOG="<LOGPATH>"
+UpgradeBehavior: install
+ProductCode: Meltype
+ReleaseDate: 2026-12-31
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://github.com/meltype/Meltype/releases/download/v2.0.0/Meltype-2.0.0-setup.exe
+    InstallerSha256: 556812980DD326168DCB0A8E192A6436FE0596280AD2D981FA5782F138225DEC
+ManifestType: installer
+ManifestVersion: 1.28.0
